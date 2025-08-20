@@ -19,7 +19,55 @@ Here are some ideas to get you started:
 
 ###
 
-<p align="left">I’m a final-year Computer Science and Engineering student at SNS College of Engineering (CGPA 8.64) with a passion for becoming a full-stack developer. Skilled in HTML, CSS, JavaScript, React and currently exploring Spring Boot, I also have experience with GitHub and Firebase. I’ve built projects like AppointmentPro (appointment booking website) and an E-Learning Platform, and interned at Inpro (JavaScript event handling) and Mindful AI (full-stack development). I’m NPTEL-certified in Java, attended a Java bootcamp, and served as Tech Lead in the LeetCode Championship Program, guiding eight students in coding and communication. Focused and organized, I strive for quality in my work while continuously improving my adaptability and multitasking skills.</p>
+<p align="left">
+
+✨ *“Bringing Ideas to Life with Code.”*
+
+Hi! I’m **Mounika B**, an **Aspiring Full Stack Developer** with hands-on experience in **ReactJS, Java, Firebase, and MongoDB**. I enjoy building **responsive, user-friendly applications**, and I’m always exploring new technologies to level up my skills.
+
+---
+
+### 🚀 What I Do
+
+* 💻 **Languages & Tools:** Java, JavaScript, HTML, CSS, ReactJS, MongoDB, Firebase, Git, Postman, Figma
+* 🛠️ **Core Concepts:** REST APIs, CRUD, Responsive Design, Agile, CI/CD
+* 🎨 Passionate about creating **intuitive UIs** and **scalable backends**
+
+---
+
+### 💼 Experience
+
+* **Full Stack Developer Intern @ MindfulAI (2025):** Built & deployed a full-stack app using ReactJS + MongoDB, integrated **5+ REST APIs**, implemented secure authentication, and delivered via CI/CD.
+* **SDE Intern @ Bluestock (2025):** Developed a **responsive dashboard** from Figma designs with **6+ reusable components** and backend API integration.
+* **Front-End Developer Intern @ Inpro Software Solutions (2023):** Converted **Figma wireframes into interactive UIs** ensuring cross-browser compatibility.
+
+---
+
+### 📂 Featured Projects
+
+* **Appointment Booking System** – End-to-end scheduling app with slot availability, confirmations, and dashboards.
+* **Smart Learning Platform** – Adaptive content curation with interactive quizzes.
+* **Productivity Tracker** – A fun to-do app with dark mode, confetti effects, and progress tracking.
+
+---
+
+### 🏆 Achievements
+
+* 🌟 **Top 5% Performer (ARP Award Nominee)** – 2024
+* 🎨 Conducted a **UI/UX Bootcamp (250+ participants)** – 2023
+* 🤖 Organized a **GenAI Bootcamp on Prompt Engineering** – 2023
+* 👩‍🏫 Mentored peers on **80+ LeetCode DSA problems** – 2025
+
+
+### 📫 Let’s Connect
+
+* 💼 [LinkedIn](https://linkedin.com/in/mounika-baburajan14)
+* 🖤 [GitHub](https://github.com/MounikaSahasra)
+* 📧 [memounikababurajan@gmail.com](mailto:memounikababurajan@gmail.com)
+
+⚡ “For me, coding isn’t just about writing syntax — it’s about solving real problems and creating experiences that matter.”
+
+</p>
 
 ###
 
