@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 ###
 
-<p align="left">I’m a final-year Computer Science and Engineering student at SNS College of Engineering (CGPA 8.26) with a passion for becoming a full-stack developer. Skilled in HTML, CSS, JavaScript, and currently exploring React and Spring, I also have experience with GitHub and Firebase. I’ve built projects like AppointmentPro (appointment booking website) and an E-Learning Platform, and interned at Inpro (JavaScript event handling) and Mindful AI (full-stack development). I’m NPTEL-certified in Java, attended a Java bootcamp, and served as Tech Lead in the LeetCode Championship Program, guiding eight students in coding and communication. Focused and organized, I strive for quality in my work while continuously improving my adaptability and multitasking skills.</p>
+<p align="left">I’m a final-year Computer Science and Engineering student at SNS College of Engineering (CGPA 8.64) with a passion for becoming a full-stack developer. Skilled in HTML, CSS, JavaScript, React and currently exploring Spring Boot, I also have experience with GitHub and Firebase. I’ve built projects like AppointmentPro (appointment booking website) and an E-Learning Platform, and interned at Inpro (JavaScript event handling) and Mindful AI (full-stack development). I’m NPTEL-certified in Java, attended a Java bootcamp, and served as Tech Lead in the LeetCode Championship Program, guiding eight students in coding and communication. Focused and organized, I strive for quality in my work while continuously improving my adaptability and multitasking skills.</p>
 
 ###
 
@@ -87,8 +87,8 @@ Here are some ideas to get you started:
 ###
 
 <div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mohanraj-0101&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohanraj-0101&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MounikaSahasra&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MounikaSahasra&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
 </div>
 
 ###
